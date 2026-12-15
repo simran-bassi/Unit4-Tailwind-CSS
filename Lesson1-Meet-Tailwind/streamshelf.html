@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta name="csrf-token" content="AOa1oPg5c4vLNnhbpV4yBAuP3i5foUGPYZ3LOp7BEko">
+    <script src="/_app/csrf.js?v=7460ac71cc"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StreamShelf</title>
+    <!-- STEP 1: Add the Play CDN script here. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main>
+        <h1>StreamShelf</h1>
+        <p>Tonight’s picks</p>
+        <!-- STEP 2: Page colors and first movie card. -->
+        <!-- STEP 3: Put grid utilities on the section, not the cards. -->
+        <section aria-label="Movies" class="grid grid-cols-4 gap-6">
+            <article class="relative  aspect-2/3 overflow-hidden  rounded-xl bg-linear-to-b  from-violet-600  to-neutral-950">
+                    <div class="p-4 text-2xl font-black uppercase">NIGHT SIGNAL</div>
+                    <div class="absolute inset-x-0 bottom-0 bg-linear-to-t ">
+                        <p>Sci-fi · 2026</p>
+                        <p>A message arrives from an empty moon.</p>
+                    </div>
+            </article>
+
+            <!-- SOLO: Add your own third movie here. -->
+        </section>
+    </main>
+</body>
+
+</html>
