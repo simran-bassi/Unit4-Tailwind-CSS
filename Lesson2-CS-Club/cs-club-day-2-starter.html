@@ -2,46 +2,64 @@
 <html lang="en">
 
 <head>
-  <meta name="csrf-token" content="NRz_VNbI9NsmttHFRoOb-WgJHf5t9z1H2FgY7mNNCkM">
+  <meta name="csrf-token" content="oz4xcS02Ew0yXJvz_X2Q3mTZUK7cLYH1xH0vf_DwrVE">
   <script src="/_app/csrf.js?v=7460ac71cc"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Computer Science Club</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <main class="workspace">
-    <!-- Page shell. We will build the hero and join section in a later lesson. -->
-    <header class="club-intro">
-      <h1>Computer Science Club</h1>
-      <p>Make something. Share what you learned.</p>
+  <!-- Lesson 2: style this page from the top down.
+     Only Tailwind classes. No <style> block.
+     1. main: pad the page
+     2. main: center the page
+     3. header: two columns
+     4. logo and picture: set their sizes
+     5. links: make them buttons
+     6. links: fix the overlap
+     7. activities: three cards in a row -->
+  <main class="container mx-auto px-5">
+    <header class="grid grid-cols-2 items-center justify-items-center">
+      <div>
+        <svg class="w-48" viewBox="0 0 120 120" role="img" aria-label="CS Club logo">
+          <rect width="120" height="120" rx="24" fill="#6d28d9" /><text x="60" y="74" font-size="40"
+            font-family="monospace" font-weight="700" fill="#fff" text-anchor="middle">&lt;/&gt;</text>
+        </svg>
+        <h1>Computer Science Club</h1>
+        <p>Make something. Share what you learned.</p>
+        <ul class="flex gap-6">
+          <li><a class="inline-block px-8 py-4 rounded-md bg-violet-700 text-white" href="#activities">See activities</a></li>
+          <li><a class="inline-block px-8 py-4 rounded-md bg-violet-700 text-white"href="#join">Join the club</a></li>
+        </ul>
+      </div>
+      <svg class="w-3/4" viewBox="0 0 320 220" role="img" aria-label="A laptop showing code">
+        <rect width="320" height="220" rx="16" fill="#e0e7ff" />
+        <rect x="60" y="40" width="200" height="120" rx="8" fill="#1e293b" />
+        <rect x="80" y="60" width="90" height="10" rx="5" fill="#a78bfa" />
+        <rect x="80" y="80" width="130" height="10" rx="5" fill="#38bdf8" />
+        <rect x="80" y="100" width="70" height="10" rx="5" fill="#34d399" />
+        <rect x="80" y="120" width="110" height="10" rx="5" fill="#f472b6" />
+        <path d="M40 168h240l-16 20H56z" fill="#475569" />
+      </svg>
     </header>
-
-
-    <section id="activities" aria-label="Club activities" class="grid grid-cols-2 gap-4">
-      <article class="club-card">
-        <div class="club-art build" aria-hidden="true">&lt;/&gt;</div>
-        <div class="club-info bg-violet-700 p-4">
-          <h2>Build a game</h2>
-          <p>Sketch a quick game and play-test it with a partner.</p>
-        </div>
+    <section id="activities" class="grid grid-cols-3 gap-6">
+      <article class="bg-violet-700 p-4 text-white rounded-md">
+        <h2>Build a game</h2>
+        <p>Sketch a quick game and play-test it with a partner.</p>
       </article>
-      <article class="club-card">
-        <div class="club-art build" aria-hidden="true">&lt;/&gt;</div>
-        <div class="club-info bg-violet-700 p-4">
-          <h2>Build a game</h2>
-          <p>Sketch a quick game and play-test it with a partner.</p>
-        </div>
+      <article class="bg-violet-700 p-4 text-white rounded-md">
+        <h2>Make a website</h2>
+        <p>Design a page that solves a problem for someone at school.</p>
       </article>
-      <article class="club-card">
-        <div class="club-art build" aria-hidden="true">&lt;/&gt;</div>
-        <div class="club-info bg-violet-700 p-4">
-          <h2>Build a game</h2>
-          <p>Sketch a quick game and play-test it with a partner.</p>
-        </div>
+      <article class="bg-violet-700 p-4 text-white rounded-md">
+        <h2>Join a coding challenge</h2>
+        <p>Team up, trace a tricky problem, and explain your approach.</p>
       </article>
+    </section>
+    <section id="join">
+      <p>Join the club: stop by after school and bring an idea.</p>
     </section>
   </main>
 </body>
